@@ -103,15 +103,3 @@ The pad module was sound; the vehicle built around it was not.
 Also: mass about 7.6 kg against the 7 kg baseline, 61 printed parts in the tracks alone, pads that couldn't be removed without removing a deck, and the centre of mass about 44 mm forward.
 
 **Kept for R11:** the pad module, the probe between the pads, the coupler-protected gearbox, the common plate interface for interchangeable traversal, and the R9 gantry.
-
-## Earlier iterations (R3 to R9)
-
-R3 to R8 explored the layout: probe between two suction pads, tracks against wheels, and where the VNA and electronics sit. They led to these decisions:
-
-- Drive motors stay inside the chassis.
-- The VNA stays accessible and is never enclosed.
-- One centrifugal blower per pad with pressure feedback, using active airflow through a controlled leak rather than a perfect seal.
-- Pads stay flat, because the robot drives across the blade in more than one direction.
-- Traversal must be interchangeable: tracks and a wheel option on the same chassis interface.
-
-R9 was the first full robot with real components: blowers mounted directly on the pads, and modules that print on desktop printers.
